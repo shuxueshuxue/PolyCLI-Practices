@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/Users/lexicalmathical/Codebase/PolyCLI/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
